@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Encuestas originales: superan el límite de 100 MB de GitHub (ver README)
+src/data/raw/*/results.csv
+src/Data/raw/*/results.csv
+
+# Archivos temporales de Word
+~$*

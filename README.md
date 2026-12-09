@@ -146,8 +146,17 @@ asignar_perfil(nuevos, 'model/production/kmeans_ordinal_k4.pkl')
 Machine-Learning--IA/
 ├── README.md
 ├── requirements.txt
+├── Memoria.docx                    # Memoria del proyecto en Word
 ├── resources/
-│   └── img/                        # Figuras de resultados
+│   ├── img/                        # Figuras de resultados
+│   │   ├── comparacion_modelos.png
+│   │   ├── evolucion_perfiles.png
+│   │   ├── satisfaccion_relativa.png
+│   │   ├── seleccion_k.png
+│   │   └── uso_ia.png
+│   └── presentacion/
+│       ├── Presentacion_Perfiles_tech.pptx   # Presentación del proyecto
+│       └── Guion_presentacion.docx           # Guion de la presentación
 └── src/
     ├── memoria.ipynb               # Memoria del proyecto (resumen completo)
     ├── data/
@@ -178,7 +187,7 @@ cd Machine-Learning--IA
 pip install -r requirements.txt
 ```
 
-- **Ver resultados:** abre `src/memoria.ipynb`.
+- **Ver resultados:** abre `src/memoria.ipynb`. También está disponible en Word (`Memoria.docx`), y la presentación del proyecto está en `resources/presentacion/`.
 - **Reproducir el modelado:** ejecuta `src/notebooks/modeling_v2.ipynb`, que solo necesita los datos incluidos en el repositorio.
 - **Reproducir todo desde cero:** descarga las encuestas en `src/data/raw/` y ejecuta los notebooks en orden: `data_cleaning` → `EDA` → `preprocessing` → `modeling` → `modeling_v2`.
 

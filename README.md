@@ -4,7 +4,7 @@
 
 Proyecto individual del módulo de Machine Learning del Bootcamp de Data Science.
 
-![Python](https://img.shields.io/badge/Python-3.11-blue) ![scikit--learn](https://img.shields.io/badge/scikit--learn-Pipeline%20%2B%20K--Means-orange) ![Datos](https://img.shields.io/badge/Datos-Stack%20Overflow%20Survey-lightgrey)
+![Python](https://img.shields.io/badge/Python-3.11-blue) ![scikit--learn](<https://img.shields.io/badge/scikit--learn-Pipeline%20%2B%20K--Means-orange>) ![Datos](<https://img.shields.io/badge/Datos-Stack%20Overflow%20Survey-lightgrey>)
 
 ---
 
@@ -20,9 +20,9 @@ Responder a estas preguntas ayuda a retener talento y a diseñar políticas de p
 
 **Enfoque de Machine Learning:** aprendizaje **no supervisado** (clustering) sobre variables categóricas del perfil profesional. Después se analiza la satisfacción laboral de cada perfil en dos periodos:
 
-| Periodo | Años |
-|---|---|
-| **Pre-IA** | 2018, 2019, 2020 |
+| Periodo           | Años            |
+| ----------------- | ---------------- |
+| **Pre-IA**  | 2018, 2019, 2020 |
 | **Post-IA** | 2024, 2025, 2026 |
 
 Los años 2021-2023 se excluyen por ser un periodo de transición: ChatGPT se lanzó a finales de 2022.
@@ -58,12 +58,12 @@ Limpieza y homogeneización → EDA → Preprocesamiento → Modelado → Valida
 
 ![Comparación de modelos](resources/img/comparacion_modelos.png)
 
-| Modelo | Silhouette (Hamming) | Estabilidad (ARI) | Robustez a la imputación (ARI) |
-|---|---:|---:|---:|
-| K-Means One-Hot (k = 6) | 0,255 | 0,64 | 0,84 |
-| K-Modes Huang (k = 4) | 0,163 | 0,26 ❌ | 0,18 ❌ |
-| K-Modes Cao (k = 4) | 0,073 | 1,00 | — (64 % en un cluster) |
-| **K-Means ordinal (k = 4)** ✅ | **0,147** | **0,94** | **0,83** |
+| Modelo                               | Silhouette (Hamming) | Estabilidad (ARI) | Robustez a la imputación (ARI) |
+| ------------------------------------ | -------------------: | ----------------: | ------------------------------: |
+| K-Means One-Hot (k = 6)              |                0,255 |              0,64 |                            0,84 |
+| K-Modes Huang (k = 4)                |                0,163 |           0,26 ❌ |                         0,18 ❌ |
+| K-Modes Cao (k = 4)                  |                0,073 |              1,00 |         — (64 % en un cluster) |
+| **K-Means ordinal (k = 4)** ✅ |      **0,147** |    **0,94** |                  **0,83** |
 
 K-Modes parecía el mejor candidato, pero **sus perfiles cambiaban al cambiar la semilla**. El modelo final:
 
@@ -78,12 +78,12 @@ K-Modes parecía el mejor candidato, pero **sus perfiles cambiaban al cambiar la
 
 ### Cuatro perfiles profesionales
 
-| Perfil | Peso | Rasgos principales |
-|---|---:|---|
-| **Jóvenes en pymes** | 41 % | 18-34 años, ≤ 11 años programando, empresas de menos de 500 empleados |
-| **Sénior en pymes** | 21 % | 35 años o más, ≥ 12 años programando, empresas de menos de 500 empleados |
-| **Profesionales de gran empresa** | 26 % | Organizaciones de 1.000 empleados o más |
-| **Autónomos** | 13 % | Por cuenta propia, estructuras de menos de 20 personas |
+| Perfil                                  | Peso | Rasgos principales                                                           |
+| --------------------------------------- | ---: | ---------------------------------------------------------------------------- |
+| **Jóvenes en pymes**             | 41 % | 18-34 años, ≤ 11 años programando, empresas de menos de 500 empleados     |
+| **Sénior en pymes**              | 21 % | 35 años o más, ≥ 12 años programando, empresas de menos de 500 empleados |
+| **Profesionales de gran empresa** | 26 % | Organizaciones de 1.000 empleados o más                                     |
+| **Autónomos**                    | 13 % | Por cuenta propia, estructuras de menos de 20 personas                       |
 
 Los perfiles se definen por dos ejes: el **contexto laboral** (situación laboral y tamaño de empresa) y la **etapa profesional** (edad y años programando).
 
@@ -214,4 +214,4 @@ pip install -r requirements.txt
 
 ## 👩‍💻 Autora
 
-**Sara** · [GitHub](https://github.com/sarave-coder)
+**Sara Velasco Reguero** · [GitHub](https://github.com/sarave-coder)

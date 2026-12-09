@@ -146,8 +146,8 @@ asignar_perfil(nuevos, 'model/production/kmeans_ordinal_k4.pkl')
 Machine-Learning--IA/
 ├── README.md
 ├── requirements.txt
-├── Memoria.docx                    # Memoria del proyecto en Word
 ├── resources/
+│   ├── Memoria.docx                # Memoria del proyecto en Word
 │   ├── img/                        # Figuras de resultados
 │   │   ├── comparacion_modelos.png
 │   │   ├── evolucion_perfiles.png
@@ -155,8 +155,7 @@ Machine-Learning--IA/
 │   │   ├── seleccion_k.png
 │   │   └── uso_ia.png
 │   └── presentacion/
-│       ├── Presentacion_Perfiles_tech.pptx   # Presentación del proyecto
-│       └── Guion_presentacion.docx           # Guion de la presentación
+│       └── Presentacion_Perfiles_tech.pptx   # Presentación del proyecto
 └── src/
     ├── memoria.ipynb               # Memoria del proyecto (resumen completo)
     ├── data/
@@ -173,8 +172,12 @@ Machine-Learning--IA/
     ├── utils/
     │   └── funciones.py            # Pipeline, métricas, gráficos y asignar_perfil()
     └── model/
+        ├── kmeans_onehot_k6.pkl    # Comparativa: K-Means con One-Hot
+        ├── kmodes_huang_k4.pkl     # Comparativa: K-Modes Huang
+        ├── encoder_*.pkl           # Codificadores One-Hot (estrategias moda y mixta)
+        ├── imputer_*.pkl           # Imputadores de nulos (moda, Unknown, education)
         └── production/
-            └── kmeans_ordinal_k4.pkl
+            └── kmeans_ordinal_k4.pkl   # Modelo final
 ```
 
 ---
@@ -187,7 +190,7 @@ cd Machine-Learning--IA
 pip install -r requirements.txt
 ```
 
-- **Ver resultados:** abre `src/memoria.ipynb`. También está disponible en Word (`Memoria.docx`), y la presentación del proyecto está en `resources/presentacion/`.
+- **Ver resultados:** abre `src/memoria.ipynb`. También está disponible en Word (`resources/Memoria.docx`), y la presentación del proyecto está en `resources/presentacion/`.
 - **Reproducir el modelado:** ejecuta `src/notebooks/modeling_v2.ipynb`, que solo necesita los datos incluidos en el repositorio.
 - **Reproducir todo desde cero:** descarga las encuestas en `src/data/raw/` y ejecuta los notebooks en orden: `data_cleaning` → `EDA` → `preprocessing` → `modeling` → `modeling_v2`.
 
